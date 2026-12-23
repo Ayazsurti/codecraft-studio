@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CodeCraft Studio | Android, desktop and ERP software</title>
+<meta name="claude:search" content="Agency landing page for CodeCraft Studio, a software and mobile studio. Visitors browse services, estimate a build and prepare a booking brief. Light peach style with a purple to orange gradient.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Plus+Jakarta+Sans:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff1ee;--s:#fff;--l:#eadbdc;--t:#120d12;--m:#5c5259;--e:#f5e9fc;--g:#9a45d6;--y:#7b2fc4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--t);font:16px/1.6 'Plus Jakarta Sans',system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.w{max-width:1120px;margin:auto;padding:0 20px}section{padding:64px 0;border-top:1px solid var(--l)}
+h1{font-size:clamp(2.2rem,5.5vw,4rem);line-height:1.06;letter-spacing:-.035em;margin:0 0 20px}h2{font-size:clamp(1.6rem,3.5vw,2.4rem);letter-spacing:-.025em;margin:0 0 24px;line-height:1.15}h3{margin:0 0 8px;font-size:1.05rem}p{color:var(--m);margin:0 0 16px}
+.mono,code,pre{font-family:'JetBrains Mono',monospace;font-size:12px}
+a{color:var(--y)}:focus-visible{outline:2px solid var(--y);outline-offset:3px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:#0c1114cc;backdrop-filter:blur(14px);border-bottom:1px solid var(--l)}
+nav{display:flex;gap:18px;align-items:center;min-height:64px;flex-wrap:wrap}nav a{color:var(--m);text-decoration:none;font-size:14px}nav .brand{color:var(--t);font-weight:800;font-size:18px;margin-right:auto}
+.btn,button{font:600 14px 'Plus Jakarta Sans',system-ui,sans-serif;border:1px solid var(--l);background:var(--s);color:var(--t);padding:11px 16px;border-radius:8px;cursor:pointer;text-decoration:none;display:inline-block;transition:transform .2s,border-color .2s}
+.btn:hover,button:hover{border-color:var(--g)}.gold,nav .gold,[aria-pressed=true],[aria-selected=true]{background:var(--y);color:#14120a;border-color:var(--y)}
+.row{display:flex;gap:10px;flex-wrap:wrap}.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+.card{background:var(--s);border:1px solid var(--l);border-radius:14px;padding:20px;min-width:0;transition:transform .25s,border-color .25s}.card:hover{border-color:#6d5c25}
+.hero{display:grid;gap:40px;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));padding-top:64px;padding-bottom:64px;align-items:center}
+.stage{perspective:1000px;min-height:370px;display:grid;place-items:center;background:radial-gradient(#0b3b2e,transparent 70%)}
+.dev{width:100%;max-width:470px;transition:transform .2s;background:#080b0d;border:2px solid #46545d;border-radius:14px;padding:12px;box-shadow:0 30px 60px #0009}
+.dev.phone{max-width:230px;border-radius:32px;padding:20px 12px}
+.screen{background:var(--s);border-radius:8px;padding:14px;min-height:270px;font-size:13px}.screen div{display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid var(--l);padding:7px 0}
+.bars{height:80px;align-items:end}.bars i{flex:1;background:var(--g);border-radius:3px 3px 0 0}
+.tick{border-block:1px solid var(--l);background:var(--e);padding:10px 20px;text-align:center;color:var(--y)}
+.num{font-size:2.6rem;font-weight:800;color:var(--y)}
+dialog{background:var(--s);color:var(--t);border:1px solid var(--g);border-radius:14px;max-width:560px;width:92%;padding:24px}dialog::backdrop{background:#000b}
+pre{background:#080b0d;padding:14px;border-radius:8px;overflow-x:auto;white-space:pre-wrap}
+fieldset{border:0;padding:0;margin:0 0 24px;min-width:0}legend{font-weight:600;margin-bottom:10px}
+label{display:block;font-size:13px;color:var(--m)}input,textarea,select{width:100%;margin-top:4px;background:var(--bg);color:var(--t);border:1px solid #4a5963;border-radius:8px;padding:11px;font:inherit}
+.quote{border-color:var(--g);background:var(--e);margin-bottom:24px}.quote b{font-size:1.7rem;color:var(--y);display:block}
+ol.steps{list-style:none;padding:0;counter-reset:s}ol.steps li{counter-increment:s}ol.steps h3::before{content:counter(s) ". ";color:var(--y)}
+details{border-bottom:1px solid var(--l);padding:14px 0}summary{cursor:pointer;font-weight:600}details p{margin:10px 0 0}
+.js .rv{opacity:0;transform:translateY(20px);transition:.6s}.js .rv.in{opacity:1;transform:none}
+[hidden]{display:none!important}
+@media(max-width:640px){nav a:not(.brand,.gold){font-size:12px;order:3}nav{padding-block:10px;row-gap:4px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}}
+h1,h2,.num{font-family:Fraunces,Georgia,serif;font-weight:600}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:20;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.card{box-shadow:0 1px 0 #ffffff12 inset,0 8px 16px #0005,0 28px 48px #0004;background:#141b20d9;backdrop-filter:blur(10px)}
+.hw{position:relative;overflow:hidden;isolation:isolate}.bg{position:absolute;inset:-60px 0;z-index:-1;background:radial-gradient(circle at 75% 30%,#0b3b2e,transparent 60%);transform:translateY(var(--p,0))}.bg video{width:100%;height:100%;object-fit:cover;opacity:.25}
+.shot{position:relative;aspect-ratio:16/10;border-radius:10px;overflow:hidden;background:#080b0d;width:100%;padding:0;display:block;border:1px solid var(--l)}.shot>*{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba{position:relative;display:grid;margin:8px 0;border-radius:8px;overflow:hidden}.ba p{grid-area:1/1;margin:0;padding:20px 14px;min-height:96px}.ba .b{background:#2b2020}.ba .a{background:var(--e);color:var(--t);text-align:right;clip-path:inset(0 0 0 var(--x,50%))}.ba .b{padding-right:50%}.ba .a{padding-left:50%}
+input[type=range]{padding:0;accent-color:var(--y)}figure{margin:0}figcaption{color:var(--m);font-size:13px;margin-top:8px}
+#media{max-width:820px}#media video,#media canvas,#media img,#media svg{width:100%;aspect-ratio:16/9;object-fit:contain;background:#080b0d;border-radius:8px}
+.dev.tab{max-width:290px;border-radius:26px;padding:14px}.tab .screen{padding:0;min-height:0;aspect-ratio:9/16;overflow:hidden}.screen video{display:block;width:100%;height:100%;object-fit:cover}
+#media video{aspect-ratio:auto;max-height:65vh}
+h1,h2,.num{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:600}
+body{background:linear-gradient(120deg,#8338d6,#c2618c 55%,#f0844a) fixed}body::after{display:none}
+.sheet{max-width:1200px;margin:24px auto;background:var(--bg);border-radius:32px;box-shadow:0 30px 80px #3a0f4a55}
+header{background:#fff1eeee;border:0;border-radius:32px 32px 0 0}nav .brand{color:var(--t);display:flex;gap:10px;align-items:center}.logo{background:#120d12;color:#fff;border-radius:11px;width:38px;height:38px;display:grid;place-items:center}
+nav .links{display:flex;gap:28px;margin-right:auto;flex-wrap:wrap}nav .links a{color:var(--t)}
+.gold,nav .gold,[aria-pressed=true],[aria-selected=true]{background:linear-gradient(100deg,#7b35d4,#bd4a22);color:#fff;border-color:transparent}
+.btn,button{border-radius:12px}.hero .gold{box-shadow:0 0 0 3px var(--bg),0 0 0 4px #9a45d6}
+.card{background:#fff;box-shadow:0 10px 30px #6b235312}.card:hover{border-color:var(--g)}
+.hero{grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr))}h1 span{background:linear-gradient(90deg,#8338d6,#e8763c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.perks{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:12px;margin-top:22px;color:var(--m)}
+.orbit{display:grid;grid-template-columns:1fr minmax(0,250px) 1fr;gap:16px;align-items:center}.side{display:grid;gap:70px}
+.tile{background:#fff;border:1px solid var(--l);border-radius:16px;padding:14px 8px;text-align:center;font-weight:600;font-size:13px;box-shadow:0 14px 30px #6b235322;animation:f 6s ease-in-out infinite alternate}.tile i{display:block;font-style:normal;font-size:30px}.side:last-child .tile{animation-delay:-3s}@keyframes f{to{transform:translateY(-10px)}}
+.stage{background:none;min-height:0;display:block}.dev,.dev.phone,.dev.tab{max-width:250px;margin:auto;background:#120d12;border:0;border-radius:30px;padding:10px;box-shadow:0 30px 60px #3a0f4a44}.screen{border-radius:22px;background:#fff;min-height:420px}.tab .screen{min-height:0;background:#120d12}
+.badge{width:max-content;margin:0 auto -12px;position:relative;z-index:2;background:#fff;border-radius:10px;padding:5px 12px;font-size:12px;font-weight:600;box-shadow:0 8px 20px #6b235333}
+#tabs{justify-content:center;margin-top:16px}#tabs button{font-size:12px;padding:7px 10px}
+.strip{background:#fff;padding:24px 20px;text-align:center}.strip .row{justify-content:space-around;font-weight:800;font-size:18px;margin-top:18px;gap:20px}
+.tick{background:var(--e)}input,textarea,select{border-color:#c9b4bd;background:#fff}pre{background:#f7eef4}.quote{background:var(--e)}
+@media(max-width:640px){.sheet{margin:8px;border-radius:22px}header{border-radius:22px 22px 0 0}.orbit{grid-template-columns:1fr 1fr}.orbit>.mid{grid-column:1/-1;order:-1}.side{gap:12px}nav .links{order:3;width:100%;gap:14px}nav .brand{margin-right:auto}}
+@media(prefers-reduced-motion:reduce){.tile{animation:none}}
+.contact{background:#ffc2d6;color:#000;border-radius:18px;padding:22px;box-shadow:0 14px 34px #3a0f4a22}.contact p{color:#000;font-weight:600;overflow-wrap:anywhere}.contact p a{color:#000}
+figure svg{display:block;width:100%;height:auto;border-radius:18px;box-shadow:0 18px 40px #3a0f4a33}
+nav .brand img{display:block;height:80px;width:auto}nav{padding-block:6px}html{scroll-padding-top:calc(108px + env(safe-area-inset-top,0px))}
+@media(max-width:640px){nav .brand img{height:60px}}
+nav .links{gap:12px}nav .links a{background:#fff;border:1px solid var(--l);border-radius:999px;padding:9px 18px;font-weight:600;box-shadow:inset 0 -3px 6px #9a45d622,inset 0 2px 3px #fff,0 6px 14px #6b235326;transition:transform .2s,background .2s}nav .links a:hover,nav .links a:focus-visible{background:linear-gradient(100deg,#7b35d4,#bd4a22);color:#fff;transform:translateY(-3px) scale(1.05)}nav .links a:active{transform:scale(.96)}
+@media(max-width:640px){nav .links{gap:8px}nav .links a{padding:7px 12px}}
+.btn,button{border-radius:999px;padding-inline:20px;box-shadow:inset 0 -3px 6px #3a0f4a26,inset 0 2px 4px #ffffffb3,0 6px 14px #6b235333;transition:transform .2s,box-shadow .2s}.btn:hover,button:hover{transform:translateY(-3px) scale(1.04)}.btn:active,button:active{transform:scale(.96)}.hero .gold{box-shadow:inset 0 -3px 6px #3a0f4a40,0 0 0 3px var(--bg),0 0 0 4px #9a45d6,0 8px 18px #6b235340}button:disabled{transform:none;cursor:default}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:28px}.gal figure{margin:0;overflow:hidden;border-radius:24px;aspect-ratio:16/10;border:4px solid #fff;box-shadow:0 18px 40px #3a0f4a33;transition:transform .3s,box-shadow .3s}.gal .wide{grid-column:1/-1;aspect-ratio:8/3}.gal img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s}.gal figure:hover{transform:translateY(-6px);box-shadow:0 26px 50px #6b235355}.gal figure:hover img{transform:scale(1.08)}
+@media(max-width:560px){.gal{grid-template-columns:1fr}}
+body{background:#05090b}.spin{position:fixed;z-index:-1;pointer-events:none;top:50%;left:50%;width:160vmax;height:160vmax;margin:-80vmax 0 0 -80vmax;background:url(./assets/border.jpg) center/cover;animation:spin 45s linear infinite;will-change:transform}
+@keyframes spin{to{transform:rotate(360deg)}}
+.sheet{max-width:min(1200px,calc(100% - 120px));box-shadow:0 0 40px #19e6f066}
+@media(max-width:900px){.sheet{max-width:calc(100% - 36px)}}
+@media(max-width:640px){.sheet{max-width:calc(100% - 20px);margin:10px auto}}
+@media(prefers-reduced-motion:reduce){.spin{animation:none}}
+.hero{grid-template-columns:1fr;text-align:center}.hero .row,.perks{justify-content:center}.hero p{max-width:640px;margin-inline:auto}
+.orbit{grid-template-columns:1fr;max-width:440px;width:100%;margin:auto}.orbit>.mid{order:-1}.side{grid-template-columns:1fr 1fr;gap:14px}
+.stage{filter:drop-shadow(0 30px 30px #0008)}
+.dev,.dev.phone,.dev.tab{max-width:100%;background:linear-gradient(#2b2b30,#050506 20%);border-radius:0;padding:12px 12px 14px;box-shadow:none;clip-path:url(#curve);position:relative}
+.dev::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#0006,transparent 18%,transparent 82%,#0006),linear-gradient(115deg,#ffffff1f,transparent 35%)}
+.screen,.tab .screen{aspect-ratio:16/9;min-height:0;border-radius:0;clip-path:url(#curve);overflow:auto;padding:8% 6%;text-align:left}.tab .screen{padding:0;overflow:hidden}
+@media(max-width:640px){.orbit{grid-template-columns:1fr}.orbit>.mid{grid-column:auto}.dev,.dev.phone,.dev.tab{padding:5px}.screen:not(:has(video)){aspect-ratio:auto;min-height:300px}}
+.stage::after{content:"";display:block;width:52%;height:58px;margin:-4% auto 0;background:linear-gradient(90deg,#0b0b0d,#55555e 50%,#0b0b0d);clip-path:polygon(42% 0,58% 0,60% 76%,100% 86%,100% 100%,0 100%,0 86%,40% 76%)}.stage .dev{z-index:1}
+.stage{transform:perspective(900px) rotateY(-20deg) rotateX(5deg);transition:transform .25s;filter:drop-shadow(7px 0 0 #222228) drop-shadow(18px 34px 24px #0009);margin-block:12px}
+.side .tile:only-child{grid-column:1/-1}
+footer .grid{grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr)}.contact p{font-size:clamp(11.5px,3.3vw,15px)}.contact p a{white-space:nowrap}
+@media(max-width:760px){footer .grid{grid-template-columns:minmax(0,1fr)}.contact{padding:18px 14px}}
+</style>
+</head>
+<body>
+<div class="spin" aria-hidden="true"></div>
+<div class="sheet"><header><nav class="w" aria-label="Main"><a class="brand" href="#top"><img src="./assets/logo.png" alt="CodeCraft: Build, Develop, Innovate" width="131" height="80"></a><div class="links"><a href="#services">Services</a><a href="#top" data-reel>Visual reel</a><a href="#book">Scope builder</a><a href="#faq">FAQ</a></div><a class="btn gold" href="#book">Book a Build</a></nav></header>
+<main id="top">
+<div class="w hero">
+<div><h1><span>Apps &amp; software</span><br>built for real businesses</h1>
+<p>CodeCraft builds Android APKs, billing and ERP software and desktop dashboards, from first scope to handover.</p>
+<div class="row" style="margin-top:28px"><a class="btn gold mag" href="#book">Book a Build →</a><a class="btn mag" href="#book">Estimate cost</a><button class="mag" data-reel>Watch showreel</button></div>
+<div class="perks"><span>✦ Written scope first</span><span>✦ APK / EXE test builds</span><span>✦ Ownership agreed in writing</span></div></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><clipPath id="curve" clipPathUnits="objectBoundingBox"><path d="M0 0Q.5 .12 1 0V1Q.5 .88 0 1Z"/></clipPath></svg>
+<div class="orbit">
+<div class="side" aria-hidden="true"><div class="tile"><i>📱</i>Android APK</div><div class="tile"><i>🧾</i>Billing &amp; ERP</div></div>
+<div class="mid"><div class="stage" id="stage" role="tabpanel"><div class="dev" id="dev"><div class="screen" id="screen"></div></div></div><div class="row" role="tablist" aria-label="Device preview" id="tabs"></div><div class="row" id="vc" style="justify-content:center;margin-top:10px"><button type="button" id="vp">Play</button><button type="button" id="vs">Sound on</button></div></div>
+<div class="side" aria-hidden="true"><div class="tile"><i>📊</i>Dashboards</div></div>
+</div></div>
+<figure class="w" style="padding-block:32px"><img src="./assets/office.jpg" alt="Two developers reviewing code at a desk under a CodeCraft sign" width="1448" height="1086" loading="lazy" style="display:block;width:100%;height:auto;border-radius:22px;box-shadow:0 18px 40px #3a0f4a33"></figure>
+<section id="services"><div class="w rv">
+<h2>What we deliver</h2>
+<div class="gal"><figure class="wide"><img src="./assets/deliver1.jpg" alt="Person selecting a software network diagram" loading="lazy"></figure><figure class=""><img src="./assets/deliver2.jpg" alt="Hand holding a light bulb with cloud and business icons" loading="lazy"></figure><figure class=""><img src="./assets/deliver3.jpg" alt="Desk with a code monitor overlooking a city at sunset" loading="lazy"></figure><figure class=""><img src="./assets/deliver4.jpg" alt="Program code over a glowing digital network" loading="lazy"></figure><figure class=""><img src="./assets/deliver5.jpg" alt="Close view of source code on a screen" loading="lazy"></figure></div>
+<div class="grid">
+<div class="card"><h3>Android apps</h3><p>React Native and Expo, Gradle release APKs, GitHub Actions CI/CD and <code>version.json</code> in-app updates.</p></div>
+<div class="card"><h3>Windows business software</h3><p>C# WPF + MySQL for ID card studios, pharmacy billing and license expiry alerts.</p></div>
+<div class="card"><h3>Desktop dashboards</h3><p>Electron, React and Vite apps for daily operations and reporting.</p></div>
+
+</div>
+<div class="grid" style="margin-top:32px;text-align:center">
+<div><div class="num" data-n="4">4</div>build types</div><div><div class="num" data-n="6">6</div>plug-in modules</div><div><div class="num" data-n="4">4</div>delivery stages</div>
+</div>
+</div></section>
+
+<section id="book"><div class="w rv">
+<h2>Book your app or software</h2>
+<form id="form">
+<fieldset><legend>1. Choose a platform</legend><div class="row" id="plats"></div></fieldset>
+<fieldset><legend>2. Add modules</legend><div class="row" id="mods"></div></fieldset>
+<fieldset><legend>3. Timeline and budget tier</legend><div class="row" id="tiers"></div><label style="margin-top:18px">Your budget: <b id="budv" style="color:var(--y);font-size:1.4rem"></b><input type="range" id="bud" min="10000" max="500000" step="5000" value="75000"></label><p id="fit" role="status" style="margin:6px 0 0"></p></fieldset>
+<div class="card quote" aria-live="polite">Indicative estimate<b id="price"></b><span id="weeks"></span></div>
+<fieldset><legend>4. Your details and call slot</legend>
+<div class="grid">
+<label>Client name<input name="Name" required autocomplete="name"></label>
+<label>WhatsApp or phone<input name="Phone" type="tel" required pattern="[0-9+ ()\-]{8,18}" autocomplete="tel"></label>
+<label>Email<input name="Email" type="email" required autocomplete="email"></label>
+<label>City<input name="City" required autocomplete="address-level2"></label>
+<label>Preferred date<select name="Date" id="date"></select></label>
+<label>Preferred time (IST)<select name="Time"><option>11:00 AM</option><option>2:00 PM</option><option>4:30 PM</option><option>7:00 PM</option></select></label>
+</div>
+<label style="margin-top:16px">Project brief<textarea name="Brief" rows="4" required minlength="10" placeholder="What should it do, and who will use it?"></textarea></label>
+</fieldset>
+<button class="gold">Prepare my booking</button>
+</form>
+<div class="card" id="done" hidden tabindex="-1" style="margin-top:24px">
+<h3>Your booking brief is ready</h3><p>It is not sent yet. Send it by WhatsApp or email and we will confirm the slot.</p>
+<pre id="brief"></pre>
+<div class="row"><a class="btn gold" id="wa" target="_blank" rel="noopener">WhatsApp 90997 11585</a><a class="btn gold" id="wa2" target="_blank" rel="noopener">WhatsApp 83788 07863</a><a class="btn" id="mail">Send by email</a><button type="button" id="copy">Copy brief</button><button type="button" id="dl">Download brief</button></div>
+<p id="status" role="status"></p>
+</div>
+</div></section>
+
+<section><div class="w rv">
+<h2>How a build runs</h2>
+<ol class="steps grid">
+<li class="card"><h3>Discovery and scope</h3><p>We map users, screens and data, then agree a written scope.</p></li>
+<li class="card"><h3>UI and architecture</h3><p>You review flows and the database design before we build.</p></li>
+<li class="card"><h3>Build and CI/CD</h3><p>Regular test builds as APK or EXE files you can try.</p></li>
+<li class="card"><h3>QA, handover and support</h3><p>Testing, setup, documentation and agreed post-launch support.</p></li>
+</ol>
+</div></section>
+
+<section id="faq"><div class="w rv">
+<h2>Questions before you book</h2>
+<details><summary>Who holds the APK signing key?</summary><p>We recommend that you own it. We hand over the keystore and passwords securely. Updates must be signed with the same key, so keep a backup.</p></details>
+<details><summary>Who owns the data and source code?</summary><p>Your business data is yours. Source code ownership and third-party licenses are written into the project agreement.</p></details>
+<details><summary>Can MySQL run locally with backups?</summary><p>Yes. It can run on your shop PC or LAN server, with scheduled dumps copied to a second drive or cloud folder. We test a restore at handover.</p></details>
+<details><summary>How do updates work after launch?</summary><p>Android apps can check <code>version.json</code> and prompt users to install a new APK; Android asks the user to approve it. Desktop apps can ship with an updater. Support terms are agreed in scope.</p></details>
+</div></section>
+</main>
+<footer class="w" style="padding-block:40px;border-top:1px solid var(--l)">
+<div class="grid">
+<div class="contact"><h3>CodeCraft Studio</h3><p>WhatsApp: <a href="https://wa.me/919099711585" target="_blank" rel="noopener">+91 90997 11585</a><br>WhatsApp: <a href="https://wa.me/918378807863" target="_blank" rel="noopener">+91 83788 07863</a><br>Email: <a href="mailto:www.ayazsurti2000@gmail.com">www.ayazsurti2000@gmail.com</a><br>Email: <a href="mailto:shaikhzuber352@gmail.com">shaikhzuber352@gmail.com</a></p><div class="row"><a class="btn" id="fwa" target="_blank" rel="noopener">Chat on WhatsApp</a><a class="btn" id="fmail">Email the studio</a></div></div>
+<div><h3>Quick links</h3><p><a href="#services">Services</a><br><a href="#book">Scope builder</a><br><a href="#faq">FAQ</a></p></div>
+<div><h3>Legal</h3><p>Ownership of deliverables is set out in each written agreement.</p><button id="ipb">Copyright &amp; IP Notice</button></div>
+</div>
+<p class="mono" style="margin-top:24px">© 2026 CodeCraft Studio. All rights reserved. Original code, UI designs, custom scripts, and client deliverables remain the intellectual property of their respective rightful owners unless transferred in writing.</p>
+<p id="warn" hidden></p>
+</footer></div>
+<dialog id="ip" aria-labelledby="ipt"><h3 id="ipt">Copyright &amp; IP Notice</h3>
+<p><b>APK signing:</b> keystore custody is agreed in writing. Keep a secure backup, because updates must use the same signing key.</p>
+<p><b>Source code:</b> ownership or license transfers only as stated in a written agreement.</p>
+<p><b>Open source:</b> third-party libraries remain under their own licenses, and their notices are retained.</p>
+<p><b>DMCA and attribution:</b> email www.ayazsurti2000@gmail.com with the work, the page or file concerned, proof of your rights and your contact details.</p>
+<form method="dialog"><button>Close</button></form></dialog>
+<dialog id="media" aria-labelledby="mdt"><h3 id="mdt"></h3><div id="mdb"></div><p id="mdn"></p><div class="row"><button id="pp">Pause</button><button id="mu">Unmute</button><button id="cl">Close</button></div></dialog>
+<dialog id="modal" aria-labelledby="mt"><h3 id="mt"></h3><p id="mp"></p><pre id="mc"></pre><form method="dialog"><button>Close</button></form></dialog>
+<script>
+// EDIT THESE: WhatsApp with country code, digits only
+const CONTACT={wa:"919099711585",email:"www.ayazsurti2000@gmail.com,shaikhzuber352@gmail.com",wa2:"918378807863"};
+const $=s=>document.querySelector(s),calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const el=(t,p={})=>Object.assign(document.createElement(t),p);
+const press=(box,b)=>[...box.children].forEach(c=>c.setAttribute('aria-pressed',c===b));
+
+const rows=a=>a.map(r=>`<div><span>${r[0]}</span><b>${r[1]}</b></div>`).join('');
+const views=[
+['Showreel',false,'<video src="./assets/tv.mp4" poster="./assets/tv-poster.jpg" muted loop playsinline preload="metadata" aria-label="CodeCraft Studio showreel on a curved TV"></video>'],
+['Android APK',true,'<h3>App update</h3>'+rows([['Installed','v2.3.0'],['Available','v2.4.0'],['Signature','Verified']])+'<p>Faster offline sync and receipt sharing.</p><button id="upd">Download update</button>'],
+['Electron Dashboard',false,'<h3>Today</h3>'+rows([['Sales','₹48,250'],['Invoices','37'],['Sync','Up to date']])+'<div class="bars">'+[35,55,42,70,62,88,76].map(h=>`<i style="height:${h}%"></i>`).join('')+'</div>'],
+['C# WPF + MySQL',false,'<h3>Pharmacy inventory</h3>'+rows([['Paracetamol 500','240 strips'],['ORS sachet','18 low'],['Cough syrup','Expires in 21 days'],['License renewal','Alert in 30 days']])+'<p class="mono">SELECT name, qty FROM stock WHERE qty &lt; reorder_level;</p>']];
+function show(i){const v=views[i];$('#dev').classList.toggle('phone',v[1]);$('#screen').innerHTML=v[2];$('#dev').classList.toggle('tab',i==0);const m=$('#screen video');$('#vc').hidden=!m;if(m){m.muted=true;$('#vs').textContent='Sound on';$('#vp').textContent='Play';m.onplay=()=>$('#vp').textContent='Pause';m.onpause=()=>$('#vp').textContent='Play';$('#vp').onclick=()=>m.paused?m.play():m.pause();$('#vs').onclick=()=>{m.muted=!m.muted;$('#vs').textContent=m.muted?'Sound on':'Mute';if(m.paused)m.play()};if(!matchMedia('(prefers-reduced-motion: reduce)').matches)m.play().catch(()=>{})}[...$('#tabs').children].forEach((b,j)=>{b.setAttribute('aria-selected',i==j);b.tabIndex=i==j?0:-1});const u=$('#upd');if(u)u.onclick=()=>{let p=0;u.disabled=true;const t=setInterval(()=>{p+=20;u.textContent=p<100?`Downloading ${p}%`:'Ready to install (demo)';if(p>=100)clearInterval(t)},350)}}
+views.forEach((v,i)=>{const b=el('button',{textContent:v[0],role:'tab'});b.setAttribute('role','tab');b.onclick=()=>show(i);b.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:views.length-1}[e.key];if(d){const n=(i+d)%views.length;show(n);$('#tabs').children[n].focus()}};$('#tabs').append(b)});show(0);
+
+if(!calm){const tilt=(area,node,f)=>{area.onpointermove=e=>{if(e.pointerType!='mouse')return;const r=area.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;node.style.transform=f(x,y)};area.onpointerleave=()=>node.style.transform=''};
+tilt($('#stage'),$('#stage'),(x,y)=>`perspective(900px) rotateY(${-20+x*16}deg) rotateX(${5-y*8}deg)`);
+document.querySelectorAll('.mag,#services .card').forEach(n=>tilt(n,n,(x,y)=>`translate(${x*8}px,${y*8}px)`));
+document.documentElement.classList.add('js');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);e.target.querySelectorAll('[data-n]').forEach(n=>{let c=0;const t=setInterval(()=>{n.textContent=++c;if(c>=n.dataset.n)clearInterval(t)},120)})}),{threshold:.05});
+document.querySelectorAll('.rv').forEach(n=>io.observe(n))}
+
+// EDIT: add your files at these paths
+const A='./assets/',MEDIA={reel:A+'showreel.mp4',poster:A+'showreel-poster.jpg'};
+let raf,vid,playing;
+const dlg=$('#media'),stop=()=>{cancelAnimationFrame(raf);vid?.pause();vid=null;$('#mdb').replaceChildren()};
+dlg.onclose=stop;$('#cl').onclick=()=>dlg.close();
+function open(title){stop();$('#mdt').textContent=title;$('#mdn').textContent='';$('#pp').hidden=$('#mu').hidden=true;dlg.showModal()}
+function play(title,src,steps){open(title);const v=vid=el('video',{muted:true,playsInline:true,loop:true});$('#mdb').append(v);$('#pp').hidden=$('#mu').hidden=false;$('#pp').textContent='Pause';$('#mu').textContent='Unmute';
+$('#pp').onclick=()=>{v.paused?v.play():v.pause();$('#pp').textContent=v.paused?'Play':'Pause'};$('#mu').onclick=()=>{v.muted=!v.muted;$('#mu').textContent=v.muted?'Unmute':'Mute'};
+v.onerror=()=>{if(vid===v)anim(steps)};v.src=src;v.play().catch(()=>{if(!v.error)$('#pp').textContent='Play'})}
+function anim(steps){vid=null;const c=el('canvas',{width:960,height:540}),g=c.getContext('2d');$('#mdb').replaceChildren(c);$('#mu').hidden=true;$('#mdn').textContent='Animated preview. The video has not been added yet.';let t=0,last;playing=!calm;
+const draw=()=>{const i=Math.floor(t/3000)%steps.length;g.fillStyle='#0b3b2e';g.fillRect(0,0,960,540);g.textAlign='center';g.fillStyle='#f4d35e';g.font='600 40px Georgia';g.fillText(steps[i],480,280);g.fillStyle='#c9a227';g.fillRect(80,440,800*(t%3000)/3000,8)};
+const loop=n=>{if(playing&&last)t+=n-last;last=n;draw();raf=requestAnimationFrame(loop)};raf=requestAnimationFrame(loop);
+$('#pp').textContent=playing?'Pause':'Play';$('#pp').onclick=()=>{playing=!playing;$('#pp').textContent=playing?'Pause':'Play'}}
+document.querySelectorAll('[data-reel]').forEach(b=>b.onclick=e=>{e.preventDefault();play('Studio showreel',MEDIA.reel,['Scope the workflow','Design the data model','Build APK and EXE releases','Test on real devices','Hand over and support'])});
+$('#ipb').onclick=()=>$('#ip').showModal();
+
+// EDIT: prices in INR and base weeks
+const plats=[['Android App',60000,4],['Windows WPF + MySQL',75000,5],['Electron Desktop App',70000,5],['Full Bundle',180000,10]];
+const mods=[['Auth & Roles',8000],['Offline Sync + JSON Backup',18000],['Auto-Updater / CI-CD',10000],['PDF / Receipt Engine',8000],['Live Chat / Socket',20000],['Admin Panel',22000]];
+const tiers=[['Lean: relaxed timeline',.85,1.3],['Standard',1,1],['Priority: faster delivery',1.35,.75]];
+let P=0,T=1,M=new Set(),est;
+const money=n=>'₹'+(Math.round(n/1000)*1000).toLocaleString('en-IN');
+function calc(){const sum=(plats[P][1]+[...M].reduce((a,i)=>a+mods[i][1],0))*tiers[T][1],w=Math.ceil((plats[P][2]+M.size*.6)*tiers[T][2]);est={lo:Math.round(sum*.9/1000)*1000,range:money(sum*.9)+' to '+money(sum*1.2),weeks:w+' to '+(w+2)+' weeks'};fit();$('#price').textContent=est.range;$('#weeks').textContent='Delivery: '+est.weeks;$('#done').hidden=true}
+function group(id,data,on,first){data.forEach((d,i)=>{const b=el('button',{type:'button',textContent:d[0]});b.setAttribute('aria-pressed',i===first);b.onclick=()=>{on(i,b);calc()};$(id).append(b)})}
+group('#plats',plats,(i,b)=>{P=i;press($('#plats'),b)},0);
+group('#mods',mods,(i,b)=>{M.has(i)?M.delete(i):M.add(i);b.setAttribute('aria-pressed',M.has(i))});
+group('#tiers',tiers,(i,b)=>{T=i;press($('#tiers'),b)},1);
+for(let d=new Date(),n=0;n<8;){d.setDate(d.getDate()+1);if(d.getDay()){$('#date').append(el('option',{textContent:d.toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short',year:'numeric'})}));n++}}
+function fit(){const r=$('#bud'),b=+r.value,t=money(b)+(b==r.max?'+':'');$('#budv').textContent=t;r.setAttribute('aria-valuetext',t);$('#fit').textContent=b>=est.lo?'Your budget fits this scope.':'This scope starts around '+money(est.lo)+'. Remove a module, choose Lean, or send it anyway and we can discuss phases.'}
+$('#bud').oninput=fit;
+calc();$('#form').oninput=()=>$('#done').hidden=true;
+
+const links=(wa,mail,text)=>{const q=encodeURIComponent(text);wa.href=`https://wa.me/${CONTACT.wa}?text=${q}`;mail.href=`mailto:${CONTACT.email}?subject=CodeCraft%20Studio%20enquiry&body=${q}`};
+links($('#fwa'),$('#fmail'),'Hi CodeCraft Studio, I want to discuss a project.');
+if(!CONTACT.wa||!CONTACT.email)$('#warn').textContent='Setup needed: studio WhatsApp number and email are not added yet.';
+let text='';
+$('#form').onsubmit=e=>{e.preventDefault();text=['CodeCraft Studio booking brief',...[...new FormData(e.target)].map(([k,v])=>k+': '+v),'Platform: '+plats[P][0],'Modules: '+([...M].map(i=>mods[i][0]).join(', ')||'None'),'Tier: '+tiers[T][0],'My budget: '+$('#budv').textContent,'Estimate: '+est.range+', '+est.weeks].join('\n');$('#brief').textContent=text;links($('#wa'),$('#mail'),text);$('#wa2').href=$('#wa').href.replace(CONTACT.wa,CONTACT.wa2);$('#status').textContent='';$('#done').hidden=false;$('#done').focus()};
+$('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(text);$('#status').textContent='Brief copied.'}catch{getSelection().selectAllChildren($('#brief'));$('#status').textContent='Press Ctrl+C or long-press to copy.'}};
+let saver;
+if(window.claude){$('#dl').hidden=true;claude.use('downloads').then(d=>{saver=d;$('#dl').hidden=!d})}
+$('#dl').onclick=async()=>{const filename='codecraft-brief.txt';try{if(saver)await saver.save({filename,data:text});else{const a=el('a',{href:URL.createObjectURL(new Blob([text])),download:filename});a.click()}$('#status').textContent='Download started.'}catch{$('#status').textContent='Download did not start. Use Copy brief instead.'}};
+</script>
+</body>
+</html>
